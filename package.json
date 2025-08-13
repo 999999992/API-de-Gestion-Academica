@@ -1,0 +1,23 @@
+{
+  "name": "gestion-academica-api",
+  "version": "1.0.0",
+  "description": "API para un sistema de gestión académica",
+  "main": "index.js",
+  "type": "module", 
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "Agustin Godoy y Bruno Vagnoni",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mysql2": "^3.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.3"
+  }
+}
